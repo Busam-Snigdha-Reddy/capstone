@@ -74,12 +74,13 @@ DELETE http://localhost:3000/author-api/articles/698dd664335c5db857259b11
 ### read all articles of the user
 GET http://localhost:3000/user-api/users
 
-### Comment all articles
-PUT http://localhost:3000/user-api/comment
+### Comment with Bearer token
+PUT http://localhost:3000/user-api/users/comment
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2OThkY2E3N2U2MjQxODdkYzQyN2Q4ODAiLCJyb2xlIjoiVVNFUiIsImVtYWlsIjoic25pZ2RoYXJlZGR5QGdtYWlsLmNvbSIsImlhdCI6MTc3MDkwNjU0NSwiZXhwIjoxNzcwOTEwMTQ1fQ.5x7iy9x2dD7lVe8IriZ6ptap7ITdOr2eU0bFnADFaV8
 Content-Type: application/json
 
 {
-  "user": "snigdha",
+  "articleId": "698dcaa4e624187dc427d887",
   "comment": "Book is very good"
 }
 ###invalid path

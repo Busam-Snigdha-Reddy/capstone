@@ -17,7 +17,7 @@ commonRouter.post('/authenticate',async(req,res)=>{
             secure:false,
         });
         //send res
-        res.status(200).json({message:"login success",payload:user})
+        res.status(200).json({message:"login success",payload:user,token})
 
 })
 
